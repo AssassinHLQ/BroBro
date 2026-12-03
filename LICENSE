@@ -1,0 +1,42 @@
+This is free and unencumbered software released into the public domain.
+
+Anyone is free to copy, modify, publish, use, compile, sell, or
+distribute this software, either in source code form or as a compiled
+binary, for any purpose, commercial or non-commercial, and by any
+means.
+
+In jurisdictions that recognize copyright laws, the author or authors
+of this software dedicate any and all copyright interest in the
+software to the public domain. We make this dedication for the benefit
+of the public at large and to the detriment of our heirs and
+successors. We intend this dedication to be an overt act of
+relinquishment in perpetuity of all present and future rights to this
+software under copyright law.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+
+For more information, please refer to <https://unlicense.org>
+
+------------------------------------------------------------------------
+
+上面这段只覆盖本仓库作者自己写的那部分代码。
+
+仓库里还有从别处抄来 / 引用的内容，它们不属于上面的授权范围，
+各自遵循原作者的许可，详见 README.md 的「参考与照抄来源」和 NOTICE.md：
+
+  * 体积云 shader —— Inigo Quilez，CC BY-NC-SA 3.0（非商业性使用）
+  * 草 shader —— Steve245270533/three-stylized，MIT
+  * 草叶分布 / 野花 —— windyagain/3d-effects，见上游仓库许可
+  * 树 —— Dan Greenheck/ez-tree，MIT
+  * three.js —— MIT
+  * 天空 —— Poly Haven，CC0
+  * 备用树模型 —— Quaternius，CC0
+  * 角色模型 maki_camping.glb —— NEXON Games / Yostar，未授权，不可再分发
+
+换句话说：自己写的随便用；抄来的按原作者的规矩办；角色模型别碰。
