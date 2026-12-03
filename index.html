@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>兄弟兄弟 · three.js 风格化草地场景</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    background: #0e1410; color: #e8efe4;
+    font: 15px/1.7 system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  }
+  .wrap { width: min(880px, 92vw); padding: 48px 0 64px; }
+  h1 { margin: 0 0 6px; font-size: 34px; letter-spacing: .04em; }
+  .sub { margin: 0 0 28px; color: #9db094; font-size: 14px; }
+  .shots { display: grid; gap: 10px; grid-template-columns: 1fr 1fr; margin-bottom: 28px; }
+  .shots img { width: 100%; display: block; border-radius: 10px; border: 1px solid #24301f; }
+  .links { display: grid; gap: 12px; }
+  a.card {
+    display: block; padding: 16px 20px; border-radius: 10px; text-decoration: none;
+    background: #151d15; border: 1px solid #26331f; color: inherit; transition: .18s;
+  }
+  a.card:hover { background: #1b251a; border-color: #4b7a3a; transform: translateY(-1px); }
+  a.card b { display: block; font-size: 16px; margin-bottom: 2px; color: #cfe8b8; }
+  a.card span { color: #8fa486; font-size: 13px; }
+  footer { margin-top: 30px; color: #6f8168; font-size: 12.5px; }
+  footer a { color: #8fae7f; }
+  @media (max-width: 620px) { .shots { grid-template-columns: 1fr; } h1 { font-size: 26px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>兄弟兄弟</h1>
+  <p class="sub">three.js 风格化草地场景 · 代码基本全是照抄别人的，来源写在 README 里</p>
+
+  <div class="shots">
+    <img src="docs/preview.jpg" alt="草地场景预览">
+    <img src="docs/lighting.jpg" alt="低位暖阳与阴影">
+  </div>
+
+  <div class="links">
+    <a class="card" href="%E7%9C%9F%E7%BA%AA%E9%9C%B2%E8%90%A5_%E6%BA%90%E7%A0%81%E7%85%A7%E6%8A%84%E7%89%88.html">
+      <b>在线打开场景 →</b>
+      <span>源码版，直接跑（400× 全密度，需要独显）</span>
+    </a>
+    <a class="card" href="%E7%9C%9F%E7%BA%AA%E9%9C%B2%E8%90%A5_%E5%8D%95%E6%96%87%E4%BB%B6%E7%89%88.html">
+      <b>单文件版 →</b>
+      <span>10 MB，所有资源内联，可另存为后离线双击打开</span>
+    </a>
+    <a class="card" href="https://github.com/AssassinHLQ/xiongdi-xiongdi">
+      <b>源码仓库 →</b>
+      <span>README 里有完整的参考与照抄来源清单</span>
+    </a>
+  </div>
+
+  <footer>
+    角色模型来自《蔚蓝档案》，版权归 NEXON Games / Yostar，未授权，仅供技术演示，请勿商用或再分发。<br>
+    自己写的代码放弃权利（Unlicense），抄来的部分遵循原许可。
+  </footer>
+</div>
+</body>
+</html>
